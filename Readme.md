@@ -25,10 +25,10 @@ The repository is partitioned into focused directories reflecting core academic 
 
 This collection provides textile engineering students and course instructors with direct access to curriculum blueprints and study materials required throughout the academic term.
 
-|<img src="https://github.com/user-attachments/assets/47a80fac-c4ac-4932-ad4e-19fdf3b7d94a">|<img src="https://github.com/user-attachments/assets/3ba37695-57f3-4c38-a7cf-ca599e9b691c">|
+|<img src="https://github.com/user-attachments/assets/569c5ada-cc47-483b-bf91-cad6427e1c75">|<img src="https://github.com/user-attachments/assets/c4f23285-28c5-421b-8fb8-39d82212ae76">|
 |:------ |:------|
-|<img src="https://github.com/user-attachments/assets/1224ccce-b77d-4156-8ef8-0cf16aedbf29">|<img src="https://github.com/user-attachments/assets/e9f61cb2-55c6-4a26-9e2c-1a8116452143">|
-|<img src="https://github.com/user-attachments/assets/f5c0f74c-97c8-4530-8d85-ec63fc88222e">|<img src="https://github.com/user-attachments/assets/cf4f77b3-1dfa-4d95-824f-1ae134278026">|
+|<img src="https://github.com/user-attachments/assets/5b152455-16b2-4ae9-bb65-3e19abf09d80">|<img src="https://github.com/user-attachments/assets/d90b96dd-5c7d-45e4-bf62-138fdfaa0f37">|
+|<img src="https://github.com/user-attachments/assets/f40a0b21-55af-4b3e-9765-42056feda5b3">|<img src="https://github.com/user-attachments/assets/11b0dcc2-7cea-4796-8efb-2057deb60364">|
 
 ## 📑 Course Materials
 
@@ -149,8 +149,19 @@ Chapter 2: Color & Weave Effects
   • Stepped Twill
  - Compound Color & Weave Effects
   • Stripe Effect
+    * Weave: Simple, Warping: Compound, Wefting: Simple
+    * Weave: Stripe, Warping: Simple, Wefting: Simple
+    * Weave: Stripe, Warping: Compound, Wefting: Simple 
   • Cross-over Effect
+    * Weave: Simple, Warping: Simple, Wefting: Compound
   • Check Effect
+    * Weave: Simple, Warping: Compound, Wefting: Compound
+    * Weave: Stripe, Warping: Simple, Wefting: Compound
+    * Weave: Stripe, Warping: Compound, Wefting: Compound
+    * Weave: Check, Warping: Simple, Wefting: Simple
+    * Weave: Check, Warping: Compound, Wefting: Simple
+    * Weave: Check, Warping: Simple, Wefting: Compound
+    * Weave: Check, Warping: Compound, Wefting: Compound
 
 Chapter 3: Figuring With Extra Thread
  - Extra Warp Design
